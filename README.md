@@ -1,23 +1,23 @@
-# Audit your tech stack
+# AI Tech Stack Sustainability Audit
 
-**Track:** Module 7 — Green tech · **When:** Week 8, Day 1 · **Status:** Optional / Extra
+This repository contains the deliverables for the **LAB | Audit your tech stack** assignment. The goal of this project is to critically investigate the public sustainability information and claims made by vendors of tools actively used in an AI tech stack. 
 
-This repository contains everything you need for this lab.
+The focus is on applying honest framing—avoiding greenwashing, identifying clear vendor claims based on official sources, and highlighting critical unknowns that affect greener architectural and deployment decisions.
 
-## Files
+## Repository Structure
 
-- [`instructions.md`](./instructions.md) — the lab instructions
-- [`rubric.md`](./rubric.md) — how your submission is graded; this is what the AI reviewer checks your PR against
+* **`README.md`**: This document, providing an overview of the project and mapping the repository contents.
+* **`research.md`**: The core lab submission. It includes:
+    * **Tool Evidence Table**: A detailed breakdown of claims, evidence, and unknowns for OpenAI, n8n, Render, and Pinecone.
+    * **Transparency Comparison**: An analysis of which vendors provide actionable data versus those lacking environmental disclosures.
+    * **Reflection**: Key takeaways regarding the clearest tool, the most important unknown, and actionable changes for future bootcamp projects (e.g., changing deployment regions and implementing aggressive caching).
+    * **Reinforcement**: Application of the "functional unit (R)" concept to the audited stack.
 
-## How to complete this lab
+## Tools Audited
+* **OpenAI (GPT)**: LLM Inference & Generation
+* **n8n**: Workflow Automation & Orchestration
+* **Render**: Cloud Hosting / PaaS
+* **Pinecone**: Serverless Vector Database
 
-1. **Fork** this repository.
-2. Do the work described in `instructions.md`, committing to your fork.
-3. Open a **pull request** back into this repository.
-4. You'll receive **AI feedback** on your PR based on `rubric.md`. Address any blocking feedback and push updates to the same PR.
-
-## Submission hygiene
-
-- Keep this repository scoped to this lab only — no unrelated projects or personal files.
-- Use clear, descriptive filenames.
-- Remove secrets, API keys, and tokens before committing.
+## Key Takeaway
+Public sustainability disclosures can help guide infrastructure choices (such as explicit region selection on Render), but the severe lack of per-query energy footprints across major AI and database providers (like OpenAI and Pinecone) creates significant blind spots for measuring actual workload emissions.
